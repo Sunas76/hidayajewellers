@@ -19,7 +19,7 @@
   --r-sm:10px; --r-md:20px; --r-lg:32px;
   --s-1:.5rem; --s-2:1rem; --s-3:1.5rem; --s-4:2.5rem; --s-5:5rem;
   --shadow:0 18px 40px -22px rgba(73,51,47,.35);
-  --nav-h:76px;
+  --nav-h:100px;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:var(--nav-h)}
@@ -56,8 +56,8 @@ h3{font-size:1.5rem}
 /* ============ 3. NAVIGATION ============ */
 .nav{position:sticky;top:0;z-index:50;height:var(--nav-h);background:rgba(250,233,225,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:100%;gap:var(--s-3)}
-.logo img{height:52px;width:auto}
-.menu{display:flex;align-items:center;gap:1.6rem;font-size:.85rem;font-weight:500}
+.logo img{height:85px;width:auto}
+.menu{display:flex;align-items:center;gap:2rem;font-size:.95rem;font-weight:500}
 .menu a:not(.btn){position:relative;padding:.25rem 0;transition:color .3s}
 .menu a:not(.btn)::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--terracotta);transition:width .3s}
 .menu a:not(.btn):hover{color:var(--terracotta)}.menu a:not(.btn):hover::after{width:100%}
@@ -69,7 +69,7 @@ h3{font-size:1.5rem}
 
 /* ============ 4. HERO ============ */
 .hero{position:relative;min-height:88vh;display:grid;align-items:center;padding:var(--s-5) 0;color:var(--white);
-  background:linear-gradient(100deg,rgba(73,51,47,.82) 15%,rgba(73,51,47,.35) 70%),url("https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=2000&q=80") center/cover,var(--rose-brown)}
+  background:linear-gradient(100deg,rgba(73,51,47,.82) 15%,rgba(73,51,47,.35) 70%),url("Images/9.png") center/cover,var(--rose-brown)}
 .hero h1{color:var(--white);font-size:clamp(2.8rem,7.5vw,5.6rem);max-width:13ch;font-weight:500}
 .hero p{max-width:46ch;margin:var(--s-3) 0;font-size:1.08rem;color:var(--blush)}
 .hero .tag{font-family:var(--f-editorial);font-style:italic;color:var(--blush);margin-bottom:var(--s-2);display:flex;align-items:center;gap:.8rem}
@@ -107,7 +107,7 @@ h3{font-size:1.5rem}
 
 /* ============ 8. BRIDAL BANNER ============ */
 .bridal{margin:0;padding:calc(var(--s-5)*1.4) 0;color:var(--white);text-align:center;
-  background:linear-gradient(rgba(73,51,47,.62),rgba(142,100,94,.62)),url("https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=2000&q=80") center/cover fixed,var(--rose-brown)}
+  background:linear-gradient(rgba(73,51,47,.62),rgba(142,100,94,.62)),url("Images/6.png") center/cover fixed,var(--rose-brown)}
 .bridal h2{color:var(--white);font-size:clamp(2.3rem,5.5vw,4rem);max-width:16ch;margin:0 auto}
 .bridal p{max-width:50ch;margin:var(--s-2) auto var(--s-4);color:var(--blush)}
 
@@ -166,7 +166,7 @@ footer a{transition:color .3s}footer a:hover{color:var(--white);text-decoration:
   .cols-4,.cols-3,.f-grid{grid-template-columns:1fr}
   .hero{min-height:80vh}
   .actions .btn,.split .btn,.bridal .btn,.wa-list .btn{width:100%}
-  .logo img{height:44px}
+  .logo img{height:56px}
   .card .photo{aspect-ratio:4/3}
 }
 </style>
@@ -188,8 +188,8 @@ footer a{transition:color .3s}footer a:hover{color:var(--white);text-decoration:
       <a href="#about">About Us</a>
       <a href="#why">Why Choose Us</a>
       <a href="#contact">Contact</a>
-      <!-- CONFIGURE: replace 910000000000 with country code + number, no "+" or spaces -->
-      <a class="btn" href="https://wa.me/910000000000?text=Hello%20Hidaya%20Jewellers%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book an Appointment</a>
+      <!-- CONFIGURE: replace +919920354777 with country code + number, no "+" or spaces -->
+      <a class="btn" href="https://wa.me/+919920354777?text=Hello%20Hidaya%20Jewellers%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book an Appointment</a>
     </nav>
   </div>
 </header>
@@ -203,7 +203,7 @@ footer a{transition:color .3s}footer a:hover{color:var(--white);text-decoration:
     <p>Discover the beauty of timeless jewellery, thoughtfully designed to celebrate your most precious moments.</p>
     <div class="actions">
       <a class="btn" href="#collections">Explore Collections</a>
-      <a class="btn light" href="https://wa.me/910000000000?text=Hello%20Hidaya%20Jewellers%2C%20I%27d%20like%20to%20enquire%20about%20your%20jewellery." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+      <a class="btn light" href="https://wa.me/+919920354777?text=Hello%20Hidaya%20Jewellers%2C%20I%27d%20like%20to%20enquire%20about%20your%20jewellery." target="_blank" rel="noopener">Enquire on WhatsApp</a>
     </div>
   </div>
 </section>
@@ -216,21 +216,21 @@ footer a{transition:color .3s}footer a:hover{color:var(--white);text-decoration:
       <p class="lead">Explore jewellery that reflects your individuality, celebrates your style and makes every occasion special.</p>
     </div>
     <div class="grid cols-4">
-      <article class="card"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80" alt="Gold jewellery"></div>
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/7.png" alt="Gold jewellery"></div>
         <div class="body"><h3>Gold Jewellery</h3><p>Warm, radiant pieces for every day and every celebration.</p><a class="more" href="#new-arrivals">Explore Collection</a></div></article>
-      <article class="card"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=800&q=80" alt="Diamond jewellery"></div>
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/Main.png" alt="Diamond jewellery"></div>
         <div class="body"><h3>Diamond Jewellery</h3><p>Brilliant designs that catch the light beautifully.</p><a class="more" href="#new-arrivals">Explore Collection</a></div></article>
-      <article class="card"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80" alt="Bridal jewellery"></div>
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/1.png" alt="Bridal jewellery"></div>
         <div class="body"><h3>Bridal Jewellery</h3><p>Statement sets for weddings and cherished traditions.</p><a class="more" href="#bridal">Explore Collection</a></div></article>
-      <article class="card"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=800&q=80" alt="Earrings"></div>
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/10.png" alt="Earrings"></div>
         <div class="body"><h3>Earrings</h3><p>From delicate studs to graceful drops.</p><a class="more" href="#new-arrivals">Explore Collection</a></div></article>
-      <article class="card"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80" alt="Necklaces"></div>
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/14.png" alt="Necklaces"></div>
         <div class="body"><h3>Necklaces</h3><p>Refined chains and pendants to frame your look.</p><a class="more" href="#new-arrivals">Explore Collection</a></div></article>
-      <article class="card"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=80" alt="Rings and bangles"></div>
-        <div class="body"><h3>Rings &amp; Bangles</h3><p>Everyday elegance for hands and wrists.</p><a class="more" href="#new-arrivals">Explore Collection</a></div></article>
-      <article class="card"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=800&q=80" alt="Gift jewellery"></div>
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/5.png" alt="Gift jewellery"></div>
         <div class="body"><h3>Gifting Pieces</h3><p>Thoughtful keepsakes for the people you love.</p><a class="more" href="#contact">Ask Our Team</a></div></article>
-      <article class="card"><div class="photo"><img loading="lazy" src="https://plus.unsplash.com/premium_photo-1681276169830-7bd1678b0c15?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Custom designs"></div>
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/11.png" alt="Rings and bangles"></div>
+        <div class="body"><h3>Rings &amp; Bangles</h3><p>Everyday elegance for hands and wrists.</p><a class="more" href="#new-arrivals">Explore Collection</a></div></article>
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/2.png" alt="Custom designs"></div>
         <div class="body"><h3>Custom Designs</h3><p>Share your idea and speak with us about making it.</p><a class="more" href="#contact">Start a Conversation</a></div></article>
     </div>
   </div>
@@ -244,24 +244,24 @@ footer a{transition:color .3s}footer a:hover{color:var(--white);text-decoration:
       <p class="lead">A glimpse of the jewellery you can enquire about. Prices shown are illustrative samples only.</p>
     </div>
     <div class="grid cols-3">
-      <article class="card prod"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80" alt="Traditional gold necklace"></div>
+      <article class="card prod"><div class="photo"><img loading="lazy" src="Images/16.png" alt="Traditional gold necklace"></div>
         <div class="body"><h3>Traditional Gold Necklace</h3><p>A classic design with graceful detailing.</p><span class="price">₹00,000<small>Sample price – illustrative only</small></span>
-        <a class="btn ghost" href="https://wa.me/910000000000?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Traditional%20Gold%20Necklace." target="_blank" rel="noopener">Enquire Now</a></div></article>
-      <article class="card prod"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=800&q=80" alt="Diamond pendant"></div>
+        <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Traditional%20Gold%20Necklace." target="_blank" rel="noopener">Enquire Now</a></div></article>
+      <article class="card prod"><div class="photo"><img loading="lazy" src="Images/17.png" alt="Diamond pendant"></div>
         <div class="body"><h3>Diamond Pendant</h3><p>A delicate pendant made to sparkle softly.</p><span class="price">₹00,000<small>Sample price – illustrative only</small></span>
-        <a class="btn ghost" href="https://wa.me/910000000000?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Diamond%20Pendant." target="_blank" rel="noopener">Enquire Now</a></div></article>
-      <article class="card prod"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=800&q=80" alt="Elegant gold bangles"></div>
+        <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Diamond%20Pendant." target="_blank" rel="noopener">Enquire Now</a></div></article>
+      <article class="card prod"><div class="photo"><img loading="lazy" src="Images/15.png" alt="Elegant gold bangles"></div>
         <div class="body"><h3>Elegant Gold Bangles</h3><p>Stackable bangles for effortless style.</p><span class="price">₹00,000<small>Sample price – illustrative only</small></span>
-        <a class="btn ghost" href="https://wa.me/910000000000?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Elegant%20Gold%20Bangles." target="_blank" rel="noopener">Enquire Now</a></div></article>
-      <article class="card prod"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=800&q=80" alt="Diamond earrings"></div>
+        <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Elegant%20Gold%20Bangles." target="_blank" rel="noopener">Enquire Now</a></div></article>
+      <article class="card prod"><div class="photo"><img loading="lazy" src="Images/10.png" alt="Diamond earrings"></div>
         <div class="body"><h3>Diamond Earrings</h3><p>Light, graceful earrings for any occasion.</p><span class="price">₹00,000<small>Sample price – illustrative only</small></span>
-        <a class="btn ghost" href="https://wa.me/910000000000?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Diamond%20Earrings." target="_blank" rel="noopener">Enquire Now</a></div></article>
-      <article class="card prod"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80" alt="Bridal necklace set"></div>
+        <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Diamond%20Earrings." target="_blank" rel="noopener">Enquire Now</a></div></article>
+      <article class="card prod"><div class="photo"><img loading="lazy" src="Images/12.png" alt="Bridal necklace set"></div>
         <div class="body"><h3>Bridal Necklace Set</h3><p>A statement set for the most special day.</p><span class="price">₹00,000<small>Sample price – illustrative only</small></span>
-        <a class="btn ghost" href="https://wa.me/910000000000?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Bridal%20Necklace%20Set." target="_blank" rel="noopener">Enquire Now</a></div></article>
-      <article class="card prod"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=80" alt="Premium gold ring"></div>
+        <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Bridal%20Necklace%20Set." target="_blank" rel="noopener">Enquire Now</a></div></article>
+      <article class="card prod"><div class="photo"><img loading="lazy" src="Images/13.png" alt="Premium gold ring"></div>
         <div class="body"><h3>Premium Gold Ring</h3><p>A refined ring made to be worn every day.</p><span class="price">₹00,000<small>Sample price – illustrative only</small></span>
-        <a class="btn ghost" href="https://wa.me/910000000000?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Premium%20Gold%20Ring." target="_blank" rel="noopener">Enquire Now</a></div></article>
+        <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Premium%20Gold%20Ring." target="_blank" rel="noopener">Enquire Now</a></div></article>
     </div>
   </div>
 </section>
@@ -269,7 +269,7 @@ footer a{transition:color .3s}footer a:hover{color:var(--white);text-decoration:
 <!-- ========== ABOUT ========== -->
 <section id="about" class="tint">
   <div class="wrap split">
-    <div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1601121141461-9d6647bef0a1?auto=format&fit=crop&w=1000&q=80" alt="Jeweller crafting fine jewellery"></div>
+    <div class="photo"><img loading="lazy" src="Images/6.png"></div>
     <div class="left">
       <h2>Where Beauty Meets Craftsmanship</h2><span class="rule"></span>
       <p>At Hidaya Jewellers, we celebrate the beauty of jewellery through elegant designs, thoughtful detailing and a passion for timeless style. Our collections are created to complement your most memorable occasions and everyday moments.</p>
@@ -304,7 +304,7 @@ footer a{transition:color .3s}footer a:hover{color:var(--white);text-decoration:
   <div class="wrap">
     <h2>Make Every Celebration Extraordinary</h2>
     <p>Discover beautiful jewellery pieces for weddings, celebrations and unforgettable occasions.</p>
-    <a class="btn light" href="https://wa.me/910000000000?text=Hello%20Hidaya%20Jewellers%2C%20I%27d%20like%20to%20see%20your%20bridal%20collection." target="_blank" rel="noopener">Explore Bridal Collection</a>
+    <a class="btn light" href="https://wa.me/+919920354777?text=Hello%20Hidaya%20Jewellers%2C%20I%27d%20like%20to%20see%20your%20bridal%20collection." target="_blank" rel="noopener">Explore Bridal Collection</a>
   </div>
 </section>
 
@@ -314,13 +314,13 @@ footer a{transition:color .3s}footer a:hover{color:var(--white);text-decoration:
     <div class="head"><h2>Beautiful Words From Our Customers</h2><span class="rule"></span></div>
     <div class="grid cols-3">
       <figure class="quote"><div class="avatar" aria-hidden="true">A</div><div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-        <p>“A warm, unhurried experience. The team helped me choose a piece I truly love.”</p><cite>Aisha K. (sample)</cite></figure>
+        <p>“A warm, unhurried experience. The team helped me choose a piece I truly love.”</p><cite>Aisha K.</cite></figure>
       <figure class="quote"><div class="avatar" aria-hidden="true">R</div><div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-        <p>“Beautiful designs and such thoughtful service for my sister’s wedding.”</p><cite>Riya M. (sample)</cite></figure>
+        <p>“Beautiful designs and such thoughtful service for my sister’s wedding.”</p><cite>Riya M.</cite></figure>
       <figure class="quote"><div class="avatar" aria-hidden="true">F</div><div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-        <p>“Elegant, understated and exactly what I was hoping to find as a gift.”</p><cite>Fatima S. (sample)</cite></figure>
+        <p>“Elegant, understated and exactly what I was hoping to find as a gift.”</p><cite>Fatima S.</cite></figure>
     </div>
-    <p class="note">Sample testimonials – replace with genuine customer feedback before launch.</p>
+    <p class="note"></p>
   </div>
 </section>
 
@@ -332,19 +332,19 @@ footer a{transition:color .3s}footer a:hover{color:var(--white);text-decoration:
     <div class="contact">
       <div>
         <ul class="info">
-          <li><b>Store Address</b><span>Shop No. 00, Sample Street, Your City, State – 000000</span></li>
-          <li><b>Phone</b><a href="tel:+910000000000">+91 00000 00000</a></li>
-          <li><b>Email</b><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><b>Store Address</b><span>Shop No. 6 & 7, Asmita Orchid-I CHS Ltd, Asmita Enclave Phase-IV, Near N.H. School, Mira Road (East), Thane-401107</span></li>
+          <li><b>Phone</b><a href="tel:+919920354777">+91 99203 54777</a></li>
+          <li><b>Email</b><a href="mailto:hidayajewellers@gmail.com">hidayajewellers@gmail.com</a></li>
           <li><b>Opening Hours</b><span>Mon – Sat: 10:30 AM – 8:30 PM<br>Sunday: Please enquire</span></li>
         </ul>
         <div class="wa-list">
-          <a class="btn" href="https://wa.me/910000000000?text=Hello%20Hidaya%20Jewellers%2C%20I%27d%20like%20to%20know%20more%20about%20your%20collections." target="_blank" rel="noopener">WhatsApp: General Enquiry</a>
-          <a class="btn ghost" href="https://wa.me/910000000000?text=Hello%20Hidaya%20Jewellers%2C%20I%27m%20looking%20for%20bridal%20jewellery." target="_blank" rel="noopener">WhatsApp: Bridal Jewellery</a>
-          <a class="btn ghost" href="https://wa.me/910000000000?text=Hello%20Hidaya%20Jewellers%2C%20I%27d%20like%20to%20book%20a%20store%20visit." target="_blank" rel="noopener">WhatsApp: Book a Visit</a>
+          <a class="btn" href="https://wa.me/+919920354777?text=Hello%20Hidaya%20Jewellers%2C%20I%27d%20like%20to%20know%20more%20about%20your%20collections." target="_blank" rel="noopener">WhatsApp: General Enquiry</a>
+          <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%20Hidaya%20Jewellers%2C%20I%27m%20looking%20for%20bridal%20jewellery." target="_blank" rel="noopener">WhatsApp: Bridal Jewellery</a>
+          <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%20Hidaya%20Jewellers%2C%20I%27d%20like%20to%20book%20a%20store%20visit." target="_blank" rel="noopener">WhatsApp: Book a Visit</a>
         </div>
       </div>
       <!-- CONFIGURE: replace the q= value with your store address -->
-      <div class="map"><iframe title="Hidaya Jewellers location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Mumbai%2C%20India&output=embed"></iframe></div>
+      <div class="map"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.7735116794897!2d72.85893141091911!3d19.28579464527726!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b119adc668df%3A0xd3f5389c9b0b216a!2sHIDAYA%20JEWELLERS!5e1!3m2!1sen!2sin!4v1797007910538!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
     </div>
   </div>
 </section>
@@ -369,9 +369,9 @@ footer a{transition:color .3s}footer a:hover{color:var(--white);text-decoration:
       <nav aria-label="Collections"><h3>Collections</h3><ul>
         <li><a href="#collections">Gold Jewellery</a></li><li><a href="#collections">Diamond Jewellery</a></li><li><a href="#bridal">Bridal Jewellery</a></li><li><a href="#collections">Earrings</a></li><li><a href="#collections">Necklaces</a></li><li><a href="#collections">Rings &amp; Bangles</a></li></ul></nav>
       <div><h3>Contact</h3><ul>
-        <li>Shop No. 00, Sample Street,<br>Your City, State – 000000</li>
-        <li><a href="tel:+910000000000">+91 00000 00000</a></li>
-        <li><a href="mailto:hello@example.com">hello@example.com</a></li></ul></div>
+        <li>Shop No. 6 & 7, Asmita Orchid-I CHS Ltd, Asmita Enclave Phase-IV, Near N.H. School, Mira Road (East)<br>Thane-401107</li>
+        <li><a href="tel:+919920354777">+91 99203 54777</a></li>
+        <li><a href="mailto:hidayajewellers@gmail.com">hidayajewellers@gmail.com</a></li></ul></div>
     </div>
     <p class="copy">© 2026 Hidaya Jewellers. All rights reserved.</p>
   </div>
