@@ -378,3 +378,384 @@ footer a{transition:color .3s}footer a:hover{color:var(--white);text-decoration:
 </footer>
 </body>
 </html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hidaya Jewellers – Timeless Elegance, Beautifully Crafted</title>
+<meta name="description" content="Hidaya Jewellers – elegant gold, diamond and bridal jewellery. Timeless Elegance, Beautifully Crafted.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+/* ============ 1. DESIGN TOKENS ============ */
+:root{
+  --blush:#FAE9E1; --terracotta:#BE6956; --rose-brown:#8E645E; --ivory:#F8ECE3;
+  --white:#FFFFFF; --brown:#49332F; --muted:#806F69; --border:#EAD8D0;
+  --f-display:"Cormorant Garamond",Georgia,serif;
+  --f-editorial:"Playfair Display",Georgia,serif;
+  --f-body:"Montserrat",Arial,sans-serif;
+  --r-sm:10px; --r-md:20px; --r-lg:32px;
+  --s-1:.5rem; --s-2:1rem; --s-3:1.5rem; --s-4:2.5rem; --s-5:5rem;
+  --shadow:0 18px 40px -22px rgba(73,51,47,.35);
+  --nav-h:76px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav-h)}
+body{font-family:var(--f-body);color:var(--brown);background:var(--white);line-height:1.7;font-size:1rem;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+:focus-visible{outline:2px solid var(--terracotta);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* ============ 2. SHARED COMPONENTS ============ */
+.wrap{width:min(1200px,100% - 2.5rem);margin-inline:auto}
+section{padding:var(--s-5) 0}
+h1,h2,h3{font-family:var(--f-display);font-weight:500;line-height:1.1;color:var(--brown)}
+h2{font-size:clamp(2.1rem,4.5vw,3.2rem)}
+h3{font-size:1.5rem}
+.lead{color:var(--muted);max-width:56ch}
+.head{text-align:center;margin-bottom:var(--s-4)}
+.head .lead{margin:var(--s-2) auto 0}
+.rule{display:block;width:64px;height:1px;background:var(--terracotta);margin:var(--s-2) auto 0;position:relative}
+.rule::after{content:"";position:absolute;left:50%;top:-3px;width:7px;height:7px;background:var(--terracotta);transform:translateX(-50%) rotate(45deg)}
+.left .rule{margin-left:0}.left .rule::after{left:0;transform:rotate(45deg)}
+.btn{display:inline-block;padding:.9rem 1.8rem;border-radius:999px;font-weight:500;font-size:.88rem;letter-spacing:.04em;border:1px solid var(--terracotta);background:var(--terracotta);color:var(--white);transition:.3s;text-align:center;cursor:pointer}
+.btn:hover{background:var(--rose-brown);border-color:var(--rose-brown);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--terracotta)}
+.btn.ghost:hover{background:var(--terracotta);color:var(--white)}
+.btn.light{background:transparent;border-color:var(--white);color:var(--white)}
+.btn.light:hover{background:var(--white);color:var(--brown);border-color:var(--white)}
+.photo{overflow:hidden;background:linear-gradient(135deg,var(--blush),var(--border))}
+.photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.photo:hover img{transform:scale(1.07)}
+.tint{background:var(--blush)}.ivory{background:var(--ivory)}
+
+/* ============ 3. NAVIGATION ============ */
+.nav{position:sticky;top:0;z-index:50;height:var(--nav-h);background:rgba(250,233,225,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:100%;gap:var(--s-3)}
+.logo img{height:52px;width:auto}
+.menu{display:flex;align-items:center;gap:1.6rem;font-size:.85rem;font-weight:500}
+.menu a:not(.btn){position:relative;padding:.25rem 0;transition:color .3s}
+.menu a:not(.btn)::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--terracotta);transition:width .3s}
+.menu a:not(.btn):hover{color:var(--terracotta)}.menu a:not(.btn):hover::after{width:100%}
+.menu .btn{padding:.7rem 1.4rem}
+#nav-toggle{position:absolute;opacity:0;pointer-events:none}
+.burger{display:none;cursor:pointer;width:44px;height:44px;align-items:center;justify-content:center;flex-direction:column;gap:6px}
+.burger span{width:24px;height:2px;background:var(--brown);transition:.3s}
+#nav-toggle:focus-visible~.burger{outline:2px solid var(--terracotta)}
+
+/* ============ 4. HERO ============ */
+.hero{position:relative;min-height:88vh;display:grid;align-items:center;padding:var(--s-5) 0;color:var(--white);
+  background:linear-gradient(100deg,rgba(73,51,47,.82) 15%,rgba(73,51,47,.35) 70%),url("Images/9.png") center/cover,var(--rose-brown)}
+.hero h1{color:var(--white);font-size:clamp(2.8rem,7.5vw,5.6rem);max-width:13ch;font-weight:500}
+.hero p{max-width:46ch;margin:var(--s-3) 0;font-size:1.08rem;color:var(--blush)}
+.hero .tag{font-family:var(--f-editorial);font-style:italic;color:var(--blush);margin-bottom:var(--s-2);display:flex;align-items:center;gap:.8rem}
+.hero .tag::before{content:"";width:48px;height:1px;background:var(--blush)}
+.actions{display:flex;gap:var(--s-2);flex-wrap:wrap}
+
+/* ============ 5. COLLECTIONS & PRODUCTS ============ */
+.grid{display:grid;gap:var(--s-3)}
+.cols-4{grid-template-columns:repeat(4,1fr)}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--white);border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden;display:flex;flex-direction:column;transition:.4s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card .photo{aspect-ratio:4/5}
+.prod .photo{aspect-ratio:1/1}
+.card .body{padding:var(--s-3);display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card p{color:var(--muted);font-size:.92rem}
+.card .more{margin-top:auto;padding-top:.6rem;color:var(--terracotta);font-weight:500;font-size:.88rem;border-bottom:1px solid transparent;align-self:flex-start;transition:.3s}
+.card .more:hover{border-color:var(--terracotta)}
+.price{font-family:var(--f-editorial);color:var(--rose-brown);font-size:1.05rem}
+.price small{display:block;font-family:var(--f-body);font-size:.72rem;color:var(--muted)}
+.prod .btn{margin-top:.8rem;padding:.7rem 1.2rem}
+
+/* ============ 6. ABOUT ============ */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-5);align-items:center}
+.split .photo{aspect-ratio:4/5;border-radius:var(--r-lg) var(--r-lg) var(--r-lg) 140px;box-shadow:var(--shadow)}
+.split h2{margin-bottom:var(--s-1)}
+.split p{color:var(--muted);margin:var(--s-3) 0}
+.split .btn{margin-top:var(--s-1)}
+
+/* ============ 7. WHY CHOOSE US ============ */
+.feature{text-align:center;padding:var(--s-4) var(--s-3);background:rgba(255,255,255,.65);border:1px solid var(--border);border-radius:var(--r-md);transition:.4s}
+.feature:hover{background:var(--white);transform:translateY(-6px);box-shadow:var(--shadow)}
+.feature svg{width:46px;height:46px;stroke:var(--terracotta);fill:none;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:var(--s-2)}
+.feature p{color:var(--muted);font-size:.92rem;margin-top:.5rem}
+
+/* ============ 8. BRIDAL BANNER ============ */
+.bridal{margin:0;padding:calc(var(--s-5)*1.4) 0;color:var(--white);text-align:center;
+  background:linear-gradient(rgba(73,51,47,.62),rgba(142,100,94,.62)),url("Images/6.png") center/cover fixed,var(--rose-brown)}
+.bridal h2{color:var(--white);font-size:clamp(2.3rem,5.5vw,4rem);max-width:16ch;margin:0 auto}
+.bridal p{max-width:50ch;margin:var(--s-2) auto var(--s-4);color:var(--blush)}
+
+/* ============ 9. TESTIMONIALS ============ */
+.quote{padding:var(--s-4) var(--s-3);text-align:center;background:var(--white);border:1px solid var(--border);border-radius:var(--r-md)}
+.avatar{width:64px;height:64px;border-radius:50%;margin:0 auto var(--s-2);display:grid;place-items:center;background:linear-gradient(135deg,var(--terracotta),var(--rose-brown));color:var(--white);font-family:var(--f-display);font-size:1.6rem}
+.stars{color:var(--terracotta);letter-spacing:.2em;margin:.4rem 0 var(--s-1)}
+.quote p{font-family:var(--f-editorial);font-style:italic;color:var(--brown);font-size:1rem}
+.quote cite{display:block;font-style:normal;font-weight:600;font-size:.9rem}
+.note{text-align:center;font-size:.78rem;color:var(--muted);margin-top:var(--s-3)}
+
+/* ============ 10. CONTACT ============ */
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:var(--s-4)}
+.info li{padding:var(--s-2) 0;border-bottom:1px solid var(--border);display:flex;flex-direction:column}
+.info b{font-family:var(--f-display);font-size:1.25rem;font-weight:600;color:var(--rose-brown)}
+.info a:hover{color:var(--terracotta)}
+.wa-list{display:flex;flex-direction:column;gap:.7rem;margin-top:var(--s-3)}
+.wa{background:#fff;color:var(--terracotta)}
+.map{border-radius:var(--r-md);overflow:hidden;border:1px solid var(--border);min-height:420px;background:var(--blush)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0}
+
+/* ============ 11. FOOTER ============ */
+footer{background:var(--rose-brown);color:var(--blush);padding:var(--s-5) 0 var(--s-3)}
+.f-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:var(--s-4)}
+.f-logo{background:var(--blush);display:inline-block;padding:.6rem 1rem;border-radius:var(--r-sm);margin-bottom:var(--s-2)}
+.f-logo img{height:48px;width:auto}
+footer h3{color:var(--white);font-size:1.3rem;margin-bottom:var(--s-2)}
+footer li{margin-bottom:.5rem;font-size:.92rem}
+footer a{transition:color .3s}footer a:hover{color:var(--white);text-decoration:underline}
+.f-tag{font-family:var(--f-editorial);font-style:italic;color:var(--white);margin-bottom:.6rem}
+.social{display:flex;gap:1rem;margin-top:var(--s-2);flex-wrap:wrap}
+.social a{border:1px solid rgba(250,233,225,.5);border-radius:999px;padding:.35rem 1rem;font-size:.82rem}
+.copy{margin-top:var(--s-4);padding-top:var(--s-2);border-top:1px solid rgba(250,233,225,.25);text-align:center;font-size:.82rem}
+
+/* ============ 12. RESPONSIVE ============ */
+@media (max-width:1100px){
+  .cols-4{grid-template-columns:repeat(2,1fr)}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .burger{display:flex}
+  .menu{position:absolute;top:var(--nav-h);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:0 1.25rem;background:var(--blush);border-bottom:1px solid var(--border);max-height:0;overflow:hidden;transition:max-height .4s ease}
+  .menu a:not(.btn){padding:.9rem 0;border-bottom:1px solid var(--border)}
+  .menu .btn{margin:1rem 0}
+  #nav-toggle:checked~.menu{max-height:480px}
+  #nav-toggle:checked~.burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+  #nav-toggle:checked~.burger span:nth-child(2){opacity:0}
+  #nav-toggle:checked~.burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+  .cols-3{grid-template-columns:repeat(2,1fr)}
+  .split,.contact{grid-template-columns:1fr}
+  .split{gap:var(--s-4)}
+  .bridal{background-attachment:scroll}
+}
+@media (max-width:620px){
+  section{padding:3.5rem 0}
+  .cols-4,.cols-3,.f-grid{grid-template-columns:1fr}
+  .hero{min-height:80vh}
+  .actions .btn,.split .btn,.bridal .btn,.wa-list .btn{width:100%}
+  .logo img{height:44px}
+  .card .photo{aspect-ratio:4/3}
+}
+</style>
+</head>
+<body>
+
+<!-- ========== NAVIGATION ========== -->
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#home" aria-label="Hidaya Jewellers – Home">
+      <img src="Images/Hidaya.png" alt="Hidaya Jewellers logo" width="160" height="52">
+    </a>
+    <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu">
+    <label class="burger" for="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+    <nav class="menu" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#new-arrivals">New Arrivals</a>
+      <a href="#about">About Us</a>
+      <a href="#why">Why Choose Us</a>
+      <a href="#contact">Contact</a>
+      <!-- CONFIGURE: replace +919920354777 with country code + number, no "+" or spaces -->
+      <a class="btn" href="https://wa.me/+919920354777?text=Hello%20Hidaya%20Jewellers%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book an Appointment</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ========== HERO ========== -->
+<section class="hero" id="home">
+  <div class="wrap">
+    <p class="tag">Timeless Elegance, Beautifully Crafted.</p>
+    <h1>Elegance That Speaks Without Words</h1>
+    <p>Discover the beauty of timeless jewellery, thoughtfully designed to celebrate your most precious moments.</p>
+    <div class="actions">
+      <a class="btn" href="#collections">Explore Collections</a>
+      <a class="btn light" href="https://wa.me/+919920354777?text=Hello%20Hidaya%20Jewellers%2C%20I%27d%20like%20to%20enquire%20about%20your%20jewellery." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== COLLECTIONS ========== -->
+<section id="collections" class="ivory">
+  <div class="wrap">
+    <div class="head">
+      <h2>Discover Our Collections</h2><span class="rule"></span>
+      <p class="lead">Explore jewellery that reflects your individuality, celebrates your style and makes every occasion special.</p>
+    </div>
+    <div class="grid cols-4">
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/7.png" alt="Gold jewellery"></div>
+        <div class="body"><h3>Gold Jewellery</h3><p>Warm, radiant pieces for every day and every celebration.</p><a class="more" href="#new-arrivals">Explore Collection</a></div></article>
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/Main.png" alt="Diamond jewellery"></div>
+        <div class="body"><h3>Diamond Jewellery</h3><p>Brilliant designs that catch the light beautifully.</p><a class="more" href="#new-arrivals">Explore Collection</a></div></article>
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/1.png" alt="Bridal jewellery"></div>
+        <div class="body"><h3>Bridal Jewellery</h3><p>Statement sets for weddings and cherished traditions.</p><a class="more" href="#bridal">Explore Collection</a></div></article>
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/10.png" alt="Earrings"></div>
+        <div class="body"><h3>Earrings</h3><p>From delicate studs to graceful drops.</p><a class="more" href="#new-arrivals">Explore Collection</a></div></article>
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/14.png" alt="Necklaces"></div>
+        <div class="body"><h3>Necklaces</h3><p>Refined chains and pendants to frame your look.</p><a class="more" href="#new-arrivals">Explore Collection</a></div></article>
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/5.png" alt="Gift jewellery"></div>
+        <div class="body"><h3>Gifting Pieces</h3><p>Thoughtful keepsakes for the people you love.</p><a class="more" href="#contact">Ask Our Team</a></div></article>
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/11.png" alt="Rings and bangles"></div>
+        <div class="body"><h3>Rings &amp; Bangles</h3><p>Everyday elegance for hands and wrists.</p><a class="more" href="#new-arrivals">Explore Collection</a></div></article>
+      <article class="card"><div class="photo"><img loading="lazy" src="Images/2.png" alt="Custom designs"></div>
+        <div class="body"><h3>Custom Designs</h3><p>Share your idea and speak with us about making it.</p><a class="more" href="#contact">Start a Conversation</a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FEATURED JEWELLERY ========== -->
+<section id="new-arrivals">
+  <div class="wrap">
+    <div class="head">
+      <h2>Exquisite Pieces, Timeless Beauty</h2><span class="rule"></span>
+      <p class="lead">A glimpse of the jewellery you can enquire about. Prices shown are illustrative samples only.</p>
+    </div>
+    <div class="grid cols-3">
+      <article class="card prod"><div class="photo"><img loading="lazy" src="Images/16.png" alt="Traditional gold necklace"></div>
+        <div class="body"><h3>Traditional Gold Necklace</h3><p>A classic design with graceful detailing.</p><span class="price">₹00,000<small>Sample price – illustrative only</small></span>
+        <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Traditional%20Gold%20Necklace." target="_blank" rel="noopener">Enquire Now</a></div></article>
+      <article class="card prod"><div class="photo"><img loading="lazy" src="Images/17.png" alt="Diamond pendant"></div>
+        <div class="body"><h3>Diamond Pendant</h3><p>A delicate pendant made to sparkle softly.</p><span class="price">₹00,000<small>Sample price – illustrative only</small></span>
+        <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Diamond%20Pendant." target="_blank" rel="noopener">Enquire Now</a></div></article>
+      <article class="card prod"><div class="photo"><img loading="lazy" src="Images/15.png" alt="Elegant gold bangles"></div>
+        <div class="body"><h3>Elegant Gold Bangles</h3><p>Stackable bangles for effortless style.</p><span class="price">₹00,000<small>Sample price – illustrative only</small></span>
+        <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Elegant%20Gold%20Bangles." target="_blank" rel="noopener">Enquire Now</a></div></article>
+      <article class="card prod"><div class="photo"><img loading="lazy" src="Images/10.png" alt="Diamond earrings"></div>
+        <div class="body"><h3>Diamond Earrings</h3><p>Light, graceful earrings for any occasion.</p><span class="price">₹00,000<small>Sample price – illustrative only</small></span>
+        <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Diamond%20Earrings." target="_blank" rel="noopener">Enquire Now</a></div></article>
+      <article class="card prod"><div class="photo"><img loading="lazy" src="Images/12.png" alt="Bridal necklace set"></div>
+        <div class="body"><h3>Bridal Necklace Set</h3><p>A statement set for the most special day.</p><span class="price">₹00,000<small>Sample price – illustrative only</small></span>
+        <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Bridal%20Necklace%20Set." target="_blank" rel="noopener">Enquire Now</a></div></article>
+      <article class="card prod"><div class="photo"><img loading="lazy" src="Images/13.png" alt="Premium gold ring"></div>
+        <div class="body"><h3>Premium Gold Ring</h3><p>A refined ring made to be worn every day.</p><span class="price">₹00,000<small>Sample price – illustrative only</small></span>
+        <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20the%20Premium%20Gold%20Ring." target="_blank" rel="noopener">Enquire Now</a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section id="about" class="tint">
+  <div class="wrap split">
+    <div class="photo"><img loading="lazy" src="Images/6.png"></div>
+    <div class="left">
+      <h2>Where Beauty Meets Craftsmanship</h2><span class="rule"></span>
+      <p>At Hidaya Jewellers, we celebrate the beauty of jewellery through elegant designs, thoughtful detailing and a passion for timeless style. Our collections are created to complement your most memorable occasions and everyday moments.</p>
+      <a class="btn" href="#contact">Our Story</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== WHY CHOOSE US ========== -->
+<section id="why">
+  <div class="wrap">
+    <div class="head"><h2>Why Choose Hidaya Jewellers</h2><span class="rule"></span></div>
+    <div class="grid cols-4">
+      <div class="feature">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l8 10-8 26-8-26z"/><path d="M16 16h16M8 16l8 0M32 16h8"/></svg>
+        <h3>Elegant Designs</h3><p>Timeless styles made to flatter and to last in your memory.</p></div>
+      <div class="feature">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="11"/><path d="M29 29l12 12"/></svg>
+        <h3>Attention to Detail</h3><p>Every finish and setting is considered with care.</p></div>
+      <div class="feature">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 12h32v20H20l-8 8v-8H8z"/></svg>
+        <h3>Personalised Assistance</h3><p>Friendly guidance to help you find the right piece.</p></div>
+      <div class="feature">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40S7 29 7 17a9 9 0 0117-4 9 9 0 0117 4c0 12-17 23-17 23z"/></svg>
+        <h3>Memorable Experiences</h3><p>A welcoming visit that makes every occasion feel special.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== BRIDAL ========== -->
+<section class="bridal" id="bridal">
+  <div class="wrap">
+    <h2>Make Every Celebration Extraordinary</h2>
+    <p>Discover beautiful jewellery pieces for weddings, celebrations and unforgettable occasions.</p>
+    <a class="btn light" href="https://wa.me/+919920354777?text=Hello%20Hidaya%20Jewellers%2C%20I%27d%20like%20to%20see%20your%20bridal%20collection." target="_blank" rel="noopener">Explore Bridal Collection</a>
+  </div>
+</section>
+
+<!-- ========== TESTIMONIALS ========== -->
+<section class="ivory">
+  <div class="wrap">
+    <div class="head"><h2>Beautiful Words From Our Customers</h2><span class="rule"></span></div>
+    <div class="grid cols-3">
+      <figure class="quote"><div class="avatar" aria-hidden="true">A</div><div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>“A warm, unhurried experience. The team helped me choose a piece I truly love.”</p><cite>Aisha K.</cite></figure>
+      <figure class="quote"><div class="avatar" aria-hidden="true">R</div><div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>“Beautiful designs and such thoughtful service for my sister’s wedding.”</p><cite>Riya M.</cite></figure>
+      <figure class="quote"><div class="avatar" aria-hidden="true">F</div><div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>“Elegant, understated and exactly what I was hoping to find as a gift.”</p><cite>Fatima S.</cite></figure>
+    </div>
+    <p class="note"></p>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section id="contact">
+  <div class="wrap">
+    <div class="head"><h2>Visit Us or Enquire Online</h2><span class="rule"></span>
+      <p class="lead">Sample contact details are shown below – update them with your real store information.</p></div>
+    <div class="contact">
+      <div>
+        <ul class="info">
+          <li><b>Store Address</b><span>Shop No. 6 & 7, Asmita Orchid-I CHS Ltd, Asmita Enclave Phase-IV, Near N.H. School, Mira Road (East), Thane-401107</span></li>
+          <li><b>Phone</b><a href="tel:+919920354777">+91 99203 54777</a></li>
+          <li><b>Email</b><a href="mailto:hidayajewellers@gmail.com">hidayajewellers@gmail.com</a></li>
+          <li><b>Opening Hours</b><span>Mon – Sat: 10:30 AM – 8:30 PM<br>Sunday: Please enquire</span></li>
+        </ul>
+        <div class="wa-list">
+          <a class="btn" href="https://wa.me/+919920354777?text=Hello%20Hidaya%20Jewellers%2C%20I%27d%20like%20to%20know%20more%20about%20your%20collections." target="_blank" rel="noopener">WhatsApp: General Enquiry</a>
+          <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%20Hidaya%20Jewellers%2C%20I%27m%20looking%20for%20bridal%20jewellery." target="_blank" rel="noopener">WhatsApp: Bridal Jewellery</a>
+          <a class="btn ghost" href="https://wa.me/+919920354777?text=Hello%20Hidaya%20Jewellers%2C%20I%27d%20like%20to%20book%20a%20store%20visit." target="_blank" rel="noopener">WhatsApp: Book a Visit</a>
+        </div>
+      </div>
+      <!-- CONFIGURE: replace the q= value with your store address -->
+      <div class="map"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.7735116794897!2d72.85893141091911!3d19.28579464527726!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b119adc668df%3A0xd3f5389c9b0b216a!2sHIDAYA%20JEWELLERS!5e1!3m2!1sen!2sin!4v1797007910538!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a class="f-logo" href="#home"><img src="Images/Hidaya.png" alt="Hidaya Jewellers logo" width="150" height="48"></a>
+        <p class="f-tag">Timeless Elegance, Beautifully Crafted.</p>
+        <p style="font-size:.92rem;max-width:34ch">Elegant jewellery designed to complement your most memorable occasions and everyday moments.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.pinterest.com/" target="_blank" rel="noopener">Pinterest</a>
+        </div>
+      </div>
+      <nav aria-label="Quick links"><h3>Quick Links</h3><ul>
+        <li><a href="#home">Home</a></li><li><a href="#collections">Collections</a></li><li><a href="#new-arrivals">New Arrivals</a></li><li><a href="#about">About Us</a></li><li><a href="#why">Why Choose Us</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+      <nav aria-label="Collections"><h3>Collections</h3><ul>
+        <li><a href="#collections">Gold Jewellery</a></li><li><a href="#collections">Diamond Jewellery</a></li><li><a href="#bridal">Bridal Jewellery</a></li><li><a href="#collections">Earrings</a></li><li><a href="#collections">Necklaces</a></li><li><a href="#collections">Rings &amp; Bangles</a></li></ul></nav>
+      <div><h3>Contact</h3><ul>
+        <li>Shop No. 6 & 7, Asmita Orchid-I CHS Ltd, Asmita Enclave Phase-IV, Near N.H. School, Mira Road (East)<br>Thane-401107</li>
+        <li><a href="tel:+919920354777">+91 99203 54777</a></li>
+        <li><a href="mailto:hidayajewellers@gmail.com">hidayajewellers@gmail.com</a></li></ul></div>
+    </div>
+    <p class="copy">© 2026 Hidaya Jewellers. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
